@@ -1,0 +1,114 @@
+name: Mend
+options:
+  bundleIdPrefix: com.leeo
+  developmentLanguage: en
+  deploymentTarget:
+    iOS: "18.0"
+    watchOS: "11.0"
+  groupSortPosition: top
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: QGAQ3AY3R3
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+    SWIFT_EMIT_LOC_STRINGS: YES
+
+targets:
+  Mend:
+    type: application
+    platform: iOS
+    sources:
+      - App
+      - Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.leeo.mend
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Mend
+        CFBundleDevelopmentRegion: en
+        CFBundleLocalizations: [en, ko]
+        UILaunchScreen: {}
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        ITSAppUsesNonExemptEncryption: false
+        NSHealthShareUsageDescription: "Mend reads resting heart rate and heart rate variability to show how they changed before your past sick episodes. Nothing leaves your iPhone."
+        NSCameraUsageDescription: "Mend uses the camera to read the medicines printed on a medicine bag. The photo stays on your iPhone."
+        NSHealthUpdateUsageDescription: "Mend does not write to Apple Health."
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+    entitlements:
+      path: App/Mend.entitlements
+      properties:
+        com.apple.developer.healthkit: true
+        com.apple.developer.healthkit.access: []
+        com.apple.security.application-groups: [group.com.leeo.mend]
+    dependencies:
+      - target: MendWidget
+      - target: MendWatch
+      - sdk: HealthKit.framework
+
+  MendWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - Widget
+      - Shared
+      - App/Resources/Localizable.xcstrings
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.leeo.mend.widget
+    info:
+      path: Widget/Info.plist
+      properties:
+        CFBundleDisplayName: Mend
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: Widget/MendWidget.entitlements
+      properties:
+        com.apple.security.application-groups: [group.com.leeo.mend]
+
+  MendWatch:
+    type: application
+    platform: watchOS
+    sources:
+      - Watch
+      - Shared/WatchMessages.swift
+      - Shared/Logic
+      - App/Resources/Localizable.xcstrings
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.leeo.mend.watchkitapp
+    info:
+      path: Watch/Info.plist
+      properties:
+        CFBundleDisplayName: Mend
+        WKApplication: true
+        WKCompanionAppBundleIdentifier: com.leeo.mend
+
+  MendTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - Tests
+    dependencies:
+      - target: Mend
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.leeo.mend.tests
+        GENERATE_INFOPLIST_FILE: YES
+
+schemes:
+  Mend:
+    build:
+      targets:
+        Mend: all
+    test:
+      targets:
+        - MendTests

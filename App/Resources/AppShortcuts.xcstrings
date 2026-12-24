@@ -1,0 +1,66 @@
+{
+  "sourceLanguage": "en",
+  "version": "1.0",
+  "strings": {
+    "Log temperature in ${applicationName}": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "${applicationName}에 체온 기록"
+          }
+        }
+      }
+    },
+    "Log temperature for ${person} in ${applicationName}": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "${applicationName}에 ${person} 체온 기록"
+          }
+        }
+      }
+    },
+    "Log medicine in ${applicationName}": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "${applicationName}에 약 기록"
+          }
+        }
+      }
+    },
+    "Log ${medication} in ${applicationName}": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "${applicationName}에 ${medication} 기록"
+          }
+        }
+      }
+    },
+    "Log Temperature": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "체온 기록"
+          }
+        }
+      }
+    },
+    "Log Medicine": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "약 기록"
+          }
+        }
+      }
+    }
+  }
+}

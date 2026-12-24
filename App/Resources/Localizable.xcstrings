@@ -1,0 +1,2366 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "%@ %@ is doing well": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ %2$@ 건강해요"
+          }
+        }
+      }
+    },
+    "%@ days": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@일"
+          }
+        }
+      }
+    },
+    "%@ days left": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@일 남음"
+          }
+        }
+      }
+    },
+    "%@ h": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@시간"
+          }
+        }
+      }
+    },
+    "%@ h fever-free goal met (since %@)": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "해열 %1$@시간 목표 달성 (%2$@부터)"
+          }
+        }
+      }
+    },
+    "%@ times a day": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "하루 %@번"
+          }
+        }
+      }
+    },
+    "%@ · %@ days": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$@일"
+          }
+        }
+      }
+    },
+    "%@ · %@ times a day": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · 하루 %2$@번"
+          }
+        }
+      }
+    },
+    "%@ – %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ – %2$@"
+          }
+        }
+      }
+    },
+    "%@ – %@ · %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ – %2$@ · %3$@"
+          }
+        }
+      }
+    },
+    "%@ – %@ · %@ days": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ – %2$@ · %3$@일"
+          }
+        }
+      }
+    },
+    "%@ – %@ · %@ people · %@ sick days in total": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ – %2$@ · %3$@명 · 총 %4$@일 아픔"
+          }
+        }
+      }
+    },
+    "%@%@ %@ vs. your usual, across %@ episodes": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "평소 대비 %1$@%2$@ %3$@ (에피소드 %4$@회 기준)"
+          }
+        }
+      }
+    },
+    "%@, %@ sick": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$@명 아픔"
+          }
+        }
+      }
+    },
+    "%@, sick": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, 아픔"
+          }
+        }
+      }
+    },
+    "+ %@ more entries (see CSV export)": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+ 기록 %@개 더 있음 (CSV 내보내기 참고)"
+          }
+        }
+      }
+    },
+    "1 year": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1년"
+          }
+        }
+      }
+    },
+    "30 days": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30일"
+          }
+        }
+      }
+    },
+    "90 days": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "90일"
+          }
+        }
+      }
+    },
+    "Acetaminophen": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아세트아미노펜"
+          }
+        }
+      }
+    },
+    "Add": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "추가"
+          }
+        }
+      }
+    },
+    "Add family member": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "가족 추가"
+          }
+        }
+      }
+    },
+    "Add medicine": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "약 추가"
+          }
+        }
+      }
+    },
+    "Add your own": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "직접 추가"
+          }
+        }
+      }
+    },
+    "Adds a temperature reading to the current sick episode.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "현재 아픈 에피소드에 체온 기록을 추가합니다."
+          }
+        }
+      }
+    },
+    "Allow interval reminders": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "투약 간격 알림 허용"
+          }
+        }
+      }
+    },
+    "Also sick at home": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "함께 아픈 가족"
+          }
+        }
+      }
+    },
+    "Amount each time (as printed)": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1회 복용량 (봉지에 적힌 대로)"
+          }
+        }
+      }
+    },
+    "Amount given (as on label or prescription)": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "먹인 양 (라벨·처방대로)"
+          }
+        }
+      }
+    },
+    "Analyze Apple Health": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple 건강 분석하기"
+          }
+        }
+      }
+    },
+    "Apple Health isn't available on this device.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 기기에서는 Apple 건강을 쓸 수 없어요."
+          }
+        }
+      }
+    },
+    "Apple Health signals": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple 건강 신호"
+          }
+        }
+      }
+    },
+    "Apple Health signals are available for the profile marked as you.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple 건강 신호는 '나'로 지정한 프로필에서만 볼 수 있어요."
+          }
+        }
+      }
+    },
+    "Apple Health signals are only read for the profile marked as you.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple 건강 데이터는 '나'로 지정한 프로필에만 사용해요."
+          }
+        }
+      }
+    },
+    "At or above your fever threshold.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설정한 발열 기준 이상이에요."
+          }
+        }
+      }
+    },
+    "Average length": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "평균 기간"
+          }
+        }
+      }
+    },
+    "Back to daycare / school": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "등원·등교 판단 보조"
+          }
+        }
+      }
+    },
+    "Before getting sick": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아프기 전 신호"
+          }
+        }
+      }
+    },
+    "Body aches": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "몸살"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "취소"
+          }
+        }
+      }
+    },
+    "Celsius (°C)": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "섭씨 (°C)"
+          }
+        }
+      }
+    },
+    "Check every line against the bag. Mend only copies what is printed; it never suggests amounts.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "약봉지와 한 줄씩 비교해 주세요. 다나음은 인쇄된 내용만 옮겨 적고, 용량을 제안하지 않아요."
+          }
+        }
+      }
+    },
+    "Check the details": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "내용 확인"
+          }
+        }
+      }
+    },
+    "Chills": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "오한"
+          }
+        }
+      }
+    },
+    "Choose from Photos": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사진 앱에서 고르기"
+          }
+        }
+      }
+    },
+    "Close": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "닫기"
+          }
+        }
+      }
+    },
+    "Color": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "색상"
+          }
+        }
+      }
+    },
+    "Color %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "색상 %@"
+          }
+        }
+      }
+    },
+    "Compares the 3 days before each past episode with the 4 weeks before that. A pattern, not a prediction or diagnosis.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지난 에피소드마다 시작 전 3일을 그 이전 4주와 비교해요. 경향일 뿐, 예측이나 진단이 아니에요."
+          }
+        }
+      }
+    },
+    "Copy this from the label or your prescription. Mend only reminds you when the interval you entered has passed; it never suggests amounts.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "라벨이나 처방전에 적힌 값을 그대로 입력하세요. 다나음은 입력한 간격이 지났을 때만 알려주고, 용량은 절대 제안하지 않아요."
+          }
+        }
+      }
+    },
+    "Cough": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기침"
+          }
+        }
+      }
+    },
+    "Couldn't read the medicines from this photo. Type them in from the bag.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 사진에서는 약을 읽지 못했어요. 약봉지를 보고 직접 입력해 주세요."
+          }
+        }
+      }
+    },
+    "Create report (%@ episodes)": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "리포트 만들기 (에피소드 %@개)"
+          }
+        }
+      }
+    },
+    "Day %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@일째"
+          }
+        }
+      }
+    },
+    "Daycares and schools set their own return rules. Enter yours; Mend only counts the time.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "등원·등교 기준은 기관마다 달라요. 우리 기관 기준을 입력하면 다나음은 시간만 세어 드려요."
+          }
+        }
+      }
+    },
+    "Days": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기간(일)"
+          }
+        }
+      }
+    },
+    "Days: not set": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복용 일수: 미입력"
+          }
+        }
+      }
+    },
+    "Debug: unlock Pro": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "디버그: Pro 잠금 해제"
+          }
+        }
+      }
+    },
+    "Delete": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "삭제"
+          }
+        }
+      }
+    },
+    "Delete episode": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "에피소드 삭제"
+          }
+        }
+      }
+    },
+    "Delete prescription": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "처방 삭제"
+          }
+        }
+      }
+    },
+    "Delete this episode and all its entries?": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 에피소드와 모든 기록을 삭제할까요?"
+          }
+        }
+      }
+    },
+    "Delete this prescription?": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 처방을 삭제할까요?"
+          }
+        }
+      }
+    },
+    "Diarrhea": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설사"
+          }
+        }
+      }
+    },
+    "Doctor report": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "진료용 리포트"
+          }
+        }
+      }
+    },
+    "Doctor report (PDF)": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "진료용 리포트 (PDF)"
+          }
+        }
+      }
+    },
+    "Doses": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "투약"
+          }
+        }
+      }
+    },
+    "Earache": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "귀 통증"
+          }
+        }
+      }
+    },
+    "Edit": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "편집"
+          }
+        }
+      }
+    },
+    "Edit prescription": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "처방 수정"
+          }
+        }
+      }
+    },
+    "Emoji": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이모지"
+          }
+        }
+      }
+    },
+    "Episodes": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "에피소드"
+          }
+        }
+      }
+    },
+    "Episodes by month": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "월별 에피소드"
+          }
+        }
+      }
+    },
+    "Episodes of different people that started within 3 days of each other.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "서로 다른 가족의 에피소드가 3일 이내에 이어서 시작된 경우예요."
+          }
+        }
+      }
+    },
+    "Episodes you log will show up here.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기록한 에피소드가 여기에 나타나요."
+          }
+        }
+      }
+    },
+    "Everyone": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모두"
+          }
+        }
+      }
+    },
+    "Everyone is well": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모두 건강해요"
+          }
+        }
+      }
+    },
+    "Everything stays on this iPhone. A backup is also saved daily to Files › On My iPhone › Mend › Backups (last 14 days). Importing never deletes anything.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모든 데이터는 이 iPhone에만 있어요. 매일 '파일 › 나의 iPhone › 다나음 › Backups'에 백업도 저장돼요(최근 14일). 가져오기는 아무것도 지우지 않아요."
+          }
+        }
+      }
+    },
+    "Export backup (JSON)": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "백업 내보내기 (JSON)"
+          }
+        }
+      }
+    },
+    "Export spreadsheet (CSV)": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "스프레드시트 내보내기 (CSV)"
+          }
+        }
+      }
+    },
+    "Fahrenheit (°F)": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "화씨 (°F)"
+          }
+        }
+      }
+    },
+    "Family": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "가족"
+          }
+        }
+      }
+    },
+    "Family member": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "가족 구성원"
+          }
+        }
+      }
+    },
+    "Fatigue": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "피로"
+          }
+        }
+      }
+    },
+    "Fever at %@. The fever-free timer starts after a normal reading.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@에 열이 있었어요. 정상 체온이 기록되면 해열 타이머가 시작돼요."
+          }
+        }
+      }
+    },
+    "Fever reducer": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "해열제"
+          }
+        }
+      }
+    },
+    "Fever reducers pause the back-to-daycare timer.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "해열제를 먹이면 등원 판단 타이머가 다시 시작돼요."
+          }
+        }
+      }
+    },
+    "Fever threshold": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "발열 기준"
+          }
+        }
+      }
+    },
+    "Fever-free and no fever reducer for %@ h of %@ h · goal at %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "해열제 없이 열 없음 %1$@/%2$@시간 · %3$@ 목표"
+          }
+        }
+      }
+    },
+    "Fever-free hours needed": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "필요한 해열 시간"
+          }
+        }
+      }
+    },
+    "Fever-free progress": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "해열 경과"
+          }
+        }
+      }
+    },
+    "First day": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복용 시작일"
+          }
+        }
+      }
+    },
+    "For %@ days": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@일 동안"
+          }
+        }
+      }
+    },
+    "From %@ · days not set": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@부터 · 복용 일수 미입력"
+          }
+        }
+      }
+    },
+    "Generated %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 생성"
+          }
+        }
+      }
+    },
+    "Given now": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지금 먹였어요"
+          }
+        }
+      }
+    },
+    "Headache": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "두통"
+          }
+        }
+      }
+    },
+    "Heart rate variability": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "심박 변이(HRV)"
+          }
+        }
+      }
+    },
+    "History": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기록"
+          }
+        }
+      }
+    },
+    "How bad?": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "얼마나 심한가요?"
+          }
+        }
+      }
+    },
+    "Ibuprofen": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이부프로펜"
+          }
+        }
+      }
+    },
+    "Illness report": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "질병 기록 리포트"
+          }
+        }
+      }
+    },
+    "Import backup…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "백업 가져오기…"
+          }
+        }
+      }
+    },
+    "Import failed: %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "가져오기 실패: %@"
+          }
+        }
+      }
+    },
+    "Imported %@ new entries.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "새 기록 %@개를 가져왔어요."
+          }
+        }
+      }
+    },
+    "Insights": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "인사이트"
+          }
+        }
+      }
+    },
+    "Interval passed": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "간격 지남"
+          }
+        }
+      }
+    },
+    "Last 12 months": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "최근 12개월"
+          }
+        }
+      }
+    },
+    "Last at %@ · %@ in 24 h": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "마지막 %1$@ · 24시간 내 %2$@회"
+          }
+        }
+      }
+    },
+    "Last day": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복용 마지막 날"
+          }
+        }
+      }
+    },
+    "Last dose of %@ was at %@. The interval you set ends at %@.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ 마지막 투약은 %2$@이었어요. 설정한 간격은 %3$@에 끝나요."
+          }
+        }
+      }
+    },
+    "Last recovered %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 회복"
+          }
+        }
+      }
+    },
+    "Latest temperature and when the medicine interval you set ends.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "최근 체온과 설정한 투약 간격이 끝나는 시각을 보여줘요."
+          }
+        }
+      }
+    },
+    "Log Medicine": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "약 기록"
+          }
+        }
+      }
+    },
+    "Log Temperature": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "체온 기록"
+          }
+        }
+      }
+    },
+    "Log anything below and a sick episode starts automatically.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아래에서 무엇이든 기록하면 아픈 에피소드가 자동으로 시작돼요."
+          }
+        }
+      }
+    },
+    "Logged %@ for %@.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%2$@에게 %1$@ 기록했어요."
+          }
+        }
+      }
+    },
+    "Logged %@ for %@. The interval you set ends at %@.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%2$@에게 %1$@ 기록했어요. 설정한 간격은 %3$@에 끝나요."
+          }
+        }
+      }
+    },
+    "Logging, family profiles, timers and backups are free forever. Pro is for the moments you need more.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기록, 가족 프로필, 타이머, 백업은 영원히 무료예요. Pro는 더 필요할 때를 위한 기능이에요."
+          }
+        }
+      }
+    },
+    "Low appetite": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "식욕 저하"
+          }
+        }
+      }
+    },
+    "Mark as recovered": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "회복으로 표시"
+          }
+        }
+      }
+    },
+    "Mark this episode as recovered?": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 에피소드를 회복으로 표시할까요?"
+          }
+        }
+      }
+    },
+    "Me": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "나"
+          }
+        }
+      }
+    },
+    "Medicine": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "약"
+          }
+        }
+      }
+    },
+    "Medicine name": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "약 이름"
+          }
+        }
+      }
+    },
+    "Medicines": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "약"
+          }
+        }
+      }
+    },
+    "Mend Pro": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다나음 Pro"
+          }
+        }
+      }
+    },
+    "Mend is a diary, not medical advice. It never calculates doses. Follow the label or your doctor, and seek care if you're worried.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다나음은 기록장이지 의료 조언이 아니에요. 용량을 계산하지 않아요. 라벨이나 의사 지시를 따르고, 걱정되면 진료를 받으세요."
+          }
+        }
+      }
+    },
+    "Mend reads the medicine names, amounts and days printed on it. You check the result before it is saved.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "봉지에 인쇄된 약 이름, 용량, 복용 일수를 읽어 드려요. 저장하기 전에 직접 확인할 수 있어요."
+          }
+        }
+      }
+    },
+    "Mild": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "약함"
+          }
+        }
+      }
+    },
+    "Min. interval %@ h": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "최소 간격 %@시간"
+          }
+        }
+      }
+    },
+    "Minimum hours between doses": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "투약 최소 간격(시간)"
+          }
+        }
+      }
+    },
+    "Moderate": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "보통"
+          }
+        }
+      }
+    },
+    "Most common symptoms": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "자주 나온 증상"
+          }
+        }
+      }
+    },
+    "My medicines": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "내 약"
+          }
+        }
+      }
+    },
+    "My symptoms": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "내 증상"
+          }
+        }
+      }
+    },
+    "Name": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이름"
+          }
+        }
+      }
+    },
+    "New family member": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "새 가족"
+          }
+        }
+      }
+    },
+    "Next month": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다음 달"
+          }
+        }
+      }
+    },
+    "No episodes in this range.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 기간에는 에피소드가 없어요."
+          }
+        }
+      }
+    },
+    "No fever recorded in this episode.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이번 에피소드에는 발열 기록이 없어요."
+          }
+        }
+      }
+    },
+    "No interval set": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "간격 미설정"
+          }
+        }
+      }
+    },
+    "No sick days yet": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아직 아픈 날이 없어요"
+          }
+        }
+      }
+    },
+    "Not enough data yet.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아직 데이터가 부족해요."
+          }
+        }
+      }
+    },
+    "Note": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "메모"
+          }
+        }
+      }
+    },
+    "Note (optional)": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "메모 (선택)"
+          }
+        }
+      }
+    },
+    "Notifications": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "알림"
+          }
+        }
+      }
+    },
+    "One report for the last 30, 90 or 365 days.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "최근 30·90·365일을 리포트 하나로."
+          }
+        }
+      }
+    },
+    "Ongoing": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "진행 중"
+          }
+        }
+      }
+    },
+    "Open Mend on your iPhone once to sync your family.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone에서 다나음을 한 번 열어 가족을 동기화하세요."
+          }
+        }
+      }
+    },
+    "Open episode": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "에피소드 열기"
+          }
+        }
+      }
+    },
+    "Passed around at home": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "집안에서 옮은 순서"
+          }
+        }
+      }
+    },
+    "Peak": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "최고"
+          }
+        }
+      }
+    },
+    "Period": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복용 기간"
+          }
+        }
+      }
+    },
+    "Person": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "가족"
+          }
+        }
+      }
+    },
+    "Pharmacy": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "약국"
+          }
+        }
+      }
+    },
+    "Pharmacy (optional)": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "약국 (선택)"
+          }
+        }
+      }
+    },
+    "Photo of the medicine bag": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "약봉지 사진"
+          }
+        }
+      }
+    },
+    "Prescribed medicines": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "처방받은 약"
+          }
+        }
+      }
+    },
+    "Prescriptions": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "처방 기록"
+          }
+        }
+      }
+    },
+    "Previous month": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이전 달"
+          }
+        }
+      }
+    },
+    "Pro is unlocked. Thank you!": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro가 활성화됐어요. 고마워요!"
+          }
+        }
+      }
+    },
+    "Products are not available right now.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지금은 상품을 불러올 수 없어요."
+          }
+        }
+      }
+    },
+    "Range": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기간"
+          }
+        }
+      }
+    },
+    "Range reports": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기간 리포트"
+          }
+        }
+      }
+    },
+    "Rash": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "발진"
+          }
+        }
+      }
+    },
+    "Reading the bag…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "약봉지를 읽는 중이에요…"
+          }
+        }
+      }
+    },
+    "Reads the medicines, amounts and days from a photo": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사진에서 약 이름, 용량, 복용 일수를 읽어요"
+          }
+        }
+      }
+    },
+    "Record that this was given to %@ now?": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@에게 지금 먹였다고 기록할까요?"
+          }
+        }
+      }
+    },
+    "Recorded by family members in the Mend app. This is a diary, not a medical assessment.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "가족이 다나음 앱에 기록한 내용이에요. 의학적 평가가 아닌 기록이에요."
+          }
+        }
+      }
+    },
+    "Records that a medicine was given, using the amount and interval saved in My medicines.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "'내 약'에 저장한 양과 간격으로 투약을 기록해요."
+          }
+        }
+      }
+    },
+    "Recovered": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "회복"
+          }
+        }
+      }
+    },
+    "Recovered now": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지금 회복"
+          }
+        }
+      }
+    },
+    "Refresh": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "새로고침"
+          }
+        }
+      }
+    },
+    "Remove this medicine": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 약 빼기"
+          }
+        }
+      }
+    },
+    "Reopen episode": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "에피소드 다시 열기"
+          }
+        }
+      }
+    },
+    "Resting heart rate": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "안정 시 심박수"
+          }
+        }
+      }
+    },
+    "Restore purchases": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "구매 복원"
+          }
+        }
+      }
+    },
+    "Rules": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기준"
+          }
+        }
+      }
+    },
+    "Runny nose": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "콧물"
+          }
+        }
+      }
+    },
+    "Save": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "저장"
+          }
+        }
+      }
+    },
+    "Save to My medicines": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "'내 약'에 저장"
+          }
+        }
+      }
+    },
+    "Scan medicine bag": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "약봉지 찍기"
+          }
+        }
+      }
+    },
+    "See Pro features": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro 기능 보기"
+          }
+        }
+      }
+    },
+    "See how your resting heart rate and HRV changed in the days before you got sick.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아프기 며칠 전 안정 시 심박수와 HRV가 어떻게 변했는지 보여줘요."
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설정"
+          }
+        }
+      }
+    },
+    "Severe": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "심함"
+          }
+        }
+      }
+    },
+    "Share CSV": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CSV 공유"
+          }
+        }
+      }
+    },
+    "Share PDF": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF 공유"
+          }
+        }
+      }
+    },
+    "Share backup file": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "백업 파일 공유"
+          }
+        }
+      }
+    },
+    "Share report": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "리포트 공유"
+          }
+        }
+      }
+    },
+    "Show": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "보기"
+          }
+        }
+      }
+    },
+    "Sick days": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아픈 날"
+          }
+        }
+      }
+    },
+    "Sick episodes": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아픈 에피소드"
+          }
+        }
+      }
+    },
+    "Sick since %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@부터 아픔"
+          }
+        }
+      }
+    },
+    "Sore throat": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "인후통"
+          }
+        }
+      }
+    },
+    "Stomachache": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복통"
+          }
+        }
+      }
+    },
+    "Stuffy nose": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "코막힘"
+          }
+        }
+      }
+    },
+    "Symptoms": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "증상"
+          }
+        }
+      }
+    },
+    "Take one photo of the medicine bag": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "약봉지를 한 장만 찍어 주세요"
+          }
+        }
+      }
+    },
+    "Take photo": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사진 찍기"
+          }
+        }
+      }
+    },
+    "Taking now": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지금 먹는 약"
+          }
+        }
+      }
+    },
+    "Tap all that apply": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "해당하는 것을 모두 누르세요"
+          }
+        }
+      }
+    },
+    "Temperature": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "체온"
+          }
+        }
+      }
+    },
+    "Temperature chart": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "체온 그래프"
+          }
+        }
+      }
+    },
+    "Temperature curve, doses and symptoms on one page per episode.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "에피소드마다 체온 곡선, 투약, 증상을 한 페이지에."
+          }
+        }
+      }
+    },
+    "Temperature unit": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "체온 단위"
+          }
+        }
+      }
+    },
+    "That family member no longer exists.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "해당 가족이 더 이상 없어요."
+          }
+        }
+      }
+    },
+    "That medicine no longer exists.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "해당 약이 더 이상 없어요."
+          }
+        }
+      }
+    },
+    "That temperature looks out of range.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "체온 값이 범위를 벗어났어요."
+          }
+        }
+      }
+    },
+    "The minimum interval you set has passed. Check the label or your doctor's instructions before giving another dose.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설정한 최소 간격이 지났어요. 다시 먹이기 전에 라벨이나 의사 지시를 확인하세요."
+          }
+        }
+      }
+    },
+    "This is me": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 프로필이 나예요"
+          }
+        }
+      }
+    },
+    "Time": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시각"
+          }
+        }
+      }
+    },
+    "Time given": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "먹인 시각"
+          }
+        }
+      }
+    },
+    "Times a day: not set": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "하루 복용 횟수: 미입력"
+          }
+        }
+      }
+    },
+    "Title (e.g. Flu, Stomach bug)": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "제목 (예: 독감, 장염)"
+          }
+        }
+      }
+    },
+    "Today": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "오늘"
+          }
+        }
+      }
+    },
+    "Turn the Digital Crown": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digital Crown을 돌리세요"
+          }
+        }
+      }
+    },
+    "Type it in instead": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "직접 입력할게요"
+          }
+        }
+      }
+    },
+    "Unlock Apple Health signals with Pro": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro로 Apple 건강 신호 열기"
+          }
+        }
+      }
+    },
+    "Uses your own rule from Settings. Check your daycare or school's policy.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설정에 입력한 기준을 써요. 어린이집·학교 규정을 꼭 확인하세요."
+          }
+        }
+      }
+    },
+    "Usual amount (from label or prescription)": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "평소 양 (라벨·처방 기준)"
+          }
+        }
+      }
+    },
+    "Usually the date the medicine was dispensed.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "보통 약을 지은 날짜예요."
+          }
+        }
+      }
+    },
+    "Vomiting": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "구토"
+          }
+        }
+      }
+    },
+    "What happened? (e.g. saw pediatrician, slept well)": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "무슨 일이 있었나요? (예: 소아과 다녀옴, 잘 잠)"
+          }
+        }
+      }
+    },
+    "Who's sick": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "누가 아픈가요"
+          }
+        }
+      }
+    },
+    "You": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "나"
+          }
+        }
+      }
+    },
+    "Your data": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "내 데이터"
+          }
+        }
+      }
+    },
+    "finished": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복용 끝"
+          }
+        }
+      }
+    },
+    "hours": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시간"
+          }
+        }
+      }
+    },
+    "last day": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "오늘이 마지막 날"
+          }
+        }
+      }
+    },
+    "min. interval ends %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "최소 간격 %@ 종료"
+          }
+        }
+      }
+    },
+    "not started": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시작 전"
+          }
+        }
+      }
+    },
+    "now": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지금"
+          }
+        }
+      }
+    },
+    "ongoing": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "진행 중"
+          }
+        }
+      }
+    },
+    "since %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@부터"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

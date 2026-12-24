@@ -1,0 +1,837 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		035B0E2CF01036546C217A7E /* Services.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE398205DA8FF0CCB3FAC4B4 /* Services.swift */; };
+		04AC16E7655150AB247D7888 /* BagScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05C1FA3706B8EB3C0A72751A /* BagScanner.swift */; };
+		06AC77C49CB77CC26A383E17 /* InsightsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FB7530BC23CE655F8C66DC2 /* InsightsView.swift */; };
+		12069A29D4FB5E488F5B9E14 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = EED0CBC66D55DE02903ED34C /* Localizable.xcstrings */; };
+		16E0EECD035248461E1A9B5E /* PrescriptionViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 657942D780C53EE42AF871D6 /* PrescriptionViews.swift */; };
+		2458728D2941DF80591DFD98 /* Logic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92AC9C3DAEC92E1A4D3D2234 /* Logic.swift */; };
+		2889A8A9B1564826706D165C /* WatchMessages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21AB8DFFA321C8443CBD44CB /* WatchMessages.swift */; };
+		2E87363F22B7F7765DA7308D /* PrescriptionParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66CC9900E2F76AD5478A0377 /* PrescriptionParser.swift */; };
+		2F434D8A358D228DE90005D2 /* BagScannerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51A433AB46C25AE70DBC4590 /* BagScannerTests.swift */; };
+		35897F339B2E11FDECF64455 /* WatchMessages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21AB8DFFA321C8443CBD44CB /* WatchMessages.swift */; };
+		37E1C3BF09FBEB0DC4226033 /* PrescriptionParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66CC9900E2F76AD5478A0377 /* PrescriptionParser.swift */; };
+		45ADAB32B7C79D423F1BF83E /* MendWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3E727CC723B04A9B2837140 /* MendWatchApp.swift */; };
+		4D8E0787F0ADC3C6565E3B44 /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 7CBFD9347E59F66F9D1CCD40 /* AppShortcuts.xcstrings */; };
+		57203E55EE6BFBB8D7820F75 /* Logic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92AC9C3DAEC92E1A4D3D2234 /* Logic.swift */; };
+		6A7F4BDD4B13C04DB600F340 /* PhoneSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 625CB293742BADB3E588D5C6 /* PhoneSession.swift */; };
+		6C6595E77DE1E63B0862C1CF /* MendWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = C587569A6C7D1F0AF5A584B7 /* MendWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		6EBA713598379E5C4F0F6ED3 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B08074D4445DF9CB049C3A0 /* Store.swift */; };
+		7595A5E4028C11CE9E74B241 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 75ED39B85274873D5B3FC36D /* Assets.xcassets */; };
+		76F059DFDFA874E4F84111A3 /* LogViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B3C6BE21F7C4DED41186F3A /* LogViews.swift */; };
+		91B2DE376A1D6B68E2E6C25A /* EpisodeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88B1C9BABF0D8173791BD518 /* EpisodeDetailView.swift */; };
+		9A8B16FD136A71F44ECED982 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB124D62BAA5B6FFFEF90739 /* SettingsView.swift */; };
+		9BDBB7E5BEA533BF84EB3B9D /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = FBAD1CDEAB810B935B57978C /* InfoPlist.xcstrings */; };
+		9DD850A9A548C15094817C24 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B283B9EB9468CB1B9285510 /* Models.swift */; };
+		A4AA86374E8985298D6DD245 /* MendWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 52982C161643EF2CCBEAB1E1 /* MendWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		AAA2B3D888AB78958E5F1E26 /* StoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0913A870624FAA58D4D8BB2B /* StoreTests.swift */; };
+		B062DC127B1FE01A33E5B206 /* LogIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 950389950AC9343E17D7D02C /* LogIntents.swift */; };
+		B253ADB6259CF356E5208274 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B08074D4445DF9CB049C3A0 /* Store.swift */; };
+		BB47435F530804A85A1C3743 /* MendWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62EB2F25F27A2088BA03C431 /* MendWidget.swift */; };
+		C232E154C7BB7AF401A8C881 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B283B9EB9468CB1B9285510 /* Models.swift */; };
+		D33711CFB13C74CA5D17FAE7 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFD965F790F66E9A5D63C109 /* HistoryView.swift */; };
+		D461617121E25E72BBF123E9 /* MendApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 332369FF378D98223BCE9255 /* MendApp.swift */; };
+		D59FBC48953EA59AF8EA3C48 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = EED0CBC66D55DE02903ED34C /* Localizable.xcstrings */; };
+		DC7CE1B0E6C9F990EF6FC1AA /* WatchMessages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21AB8DFFA321C8443CBD44CB /* WatchMessages.swift */; };
+		E05196C4D0C9B59C1C675DC5 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5201880E05D498E35988F28 /* PaywallView.swift */; };
+		E06C181A8825659A5F5752A0 /* ReportRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D969F2550E7E813DB6A5CC3E /* ReportRenderer.swift */; };
+		E15C3B8DFAF697031E731358 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = EED0CBC66D55DE02903ED34C /* Localizable.xcstrings */; };
+		EAB43FCAD37F004DEB8E865F /* Logic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92AC9C3DAEC92E1A4D3D2234 /* Logic.swift */; };
+		EFE58EDB99EB02E365193967 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAD64B7C03BAD43890F63C89 /* HomeView.swift */; };
+		F2562895E64B55652A94011C /* HealthKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5459309F3857A7564A00B277 /* HealthKit.framework */; };
+		F53C0F9D685FB29EFBDEA2CB /* PrescriptionParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66CC9900E2F76AD5478A0377 /* PrescriptionParser.swift */; };
+		F5E09B54ACA2A30936DC3723 /* LogicTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B48A37F2AF8F4DDAE267616 /* LogicTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7B83374F23E52544E8170D4E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 315A0EE0FA161FDB966F93D8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A8C688ABB5B1FC413D27D046;
+			remoteInfo = Mend;
+		};
+		C0109577A969311CD6DDC4AF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 315A0EE0FA161FDB966F93D8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 44588D45988D4261783E2114;
+			remoteInfo = MendWidget;
+		};
+		E70EE8125AB6E8BB41BF6F74 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 315A0EE0FA161FDB966F93D8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8B24C42DB33FE21DA15958CC;
+			remoteInfo = MendWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		C82A6D60D62E66FB9E70533F /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				6C6595E77DE1E63B0862C1CF /* MendWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5C6ACBA9DF6F7971B1327B0 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A4AA86374E8985298D6DD245 /* MendWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		05C1FA3706B8EB3C0A72751A /* BagScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BagScanner.swift; sourceTree = "<group>"; };
+		0913A870624FAA58D4D8BB2B /* StoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreTests.swift; sourceTree = "<group>"; };
+		0B08074D4445DF9CB049C3A0 /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		12FB5DB47EB17D2E485B86C4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		1B3C6BE21F7C4DED41186F3A /* LogViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogViews.swift; sourceTree = "<group>"; };
+		21AB8DFFA321C8443CBD44CB /* WatchMessages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchMessages.swift; sourceTree = "<group>"; };
+		2B283B9EB9468CB1B9285510 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		332369FF378D98223BCE9255 /* MendApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MendApp.swift; sourceTree = "<group>"; };
+		450F2E579E94408BCF0E76A9 /* Mend.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Mend.entitlements; sourceTree = "<group>"; };
+		51A433AB46C25AE70DBC4590 /* BagScannerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BagScannerTests.swift; sourceTree = "<group>"; };
+		52982C161643EF2CCBEAB1E1 /* MendWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = MendWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		5459309F3857A7564A00B277 /* HealthKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = HealthKit.framework; path = System/Library/Frameworks/HealthKit.framework; sourceTree = SDKROOT; };
+		5D63CD68C66D7E317D10F2B1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		5FB7530BC23CE655F8C66DC2 /* InsightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightsView.swift; sourceTree = "<group>"; };
+		625CB293742BADB3E588D5C6 /* PhoneSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneSession.swift; sourceTree = "<group>"; };
+		62EB2F25F27A2088BA03C431 /* MendWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MendWidget.swift; sourceTree = "<group>"; };
+		657942D780C53EE42AF871D6 /* PrescriptionViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrescriptionViews.swift; sourceTree = "<group>"; };
+		66CC9900E2F76AD5478A0377 /* PrescriptionParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrescriptionParser.swift; sourceTree = "<group>"; };
+		6AA31FB19FDF5F4ED428EA01 /* Mend.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Mend.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6B48A37F2AF8F4DDAE267616 /* LogicTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogicTests.swift; sourceTree = "<group>"; };
+		6F50E290C9E332FCCFF0531F /* MendWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MendWidget.entitlements; sourceTree = "<group>"; };
+		75ED39B85274873D5B3FC36D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7CBFD9347E59F66F9D1CCD40 /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = AppShortcuts.xcstrings; sourceTree = "<group>"; };
+		88B1C9BABF0D8173791BD518 /* EpisodeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EpisodeDetailView.swift; sourceTree = "<group>"; };
+		92AC9C3DAEC92E1A4D3D2234 /* Logic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Logic.swift; sourceTree = "<group>"; };
+		950389950AC9343E17D7D02C /* LogIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogIntents.swift; sourceTree = "<group>"; };
+		B5201880E05D498E35988F28 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		BB124D62BAA5B6FFFEF90739 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		BE398205DA8FF0CCB3FAC4B4 /* Services.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services.swift; sourceTree = "<group>"; };
+		C3E727CC723B04A9B2837140 /* MendWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MendWatchApp.swift; sourceTree = "<group>"; };
+		C587569A6C7D1F0AF5A584B7 /* MendWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MendWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CE06F8726E9E33E86F2F7D17 /* MendTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = MendTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D969F2550E7E813DB6A5CC3E /* ReportRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportRenderer.swift; sourceTree = "<group>"; };
+		DFD965F790F66E9A5D63C109 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		E24265F8444C1CF744B4F70C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		EAD64B7C03BAD43890F63C89 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		EED0CBC66D55DE02903ED34C /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		FBAD1CDEAB810B935B57978C /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		63EC8F99001F4E1CBA9E5A41 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F2562895E64B55652A94011C /* HealthKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0B262328072B075BBA1060AB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6AA31FB19FDF5F4ED428EA01 /* Mend.app */,
+				CE06F8726E9E33E86F2F7D17 /* MendTests.xctest */,
+				C587569A6C7D1F0AF5A584B7 /* MendWatch.app */,
+				52982C161643EF2CCBEAB1E1 /* MendWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		393C34DAD51F97AEA5731EE5 /* Watch */ = {
+			isa = PBXGroup;
+			children = (
+				12FB5DB47EB17D2E485B86C4 /* Info.plist */,
+				C3E727CC723B04A9B2837140 /* MendWatchApp.swift */,
+			);
+			path = Watch;
+			sourceTree = "<group>";
+		};
+		4485CAAC374B154E515311E5 /* Logic */ = {
+			isa = PBXGroup;
+			children = (
+				92AC9C3DAEC92E1A4D3D2234 /* Logic.swift */,
+				66CC9900E2F76AD5478A0377 /* PrescriptionParser.swift */,
+			);
+			path = Logic;
+			sourceTree = "<group>";
+		};
+		7A915FE15E343545C50489FF /* Intents */ = {
+			isa = PBXGroup;
+			children = (
+				950389950AC9343E17D7D02C /* LogIntents.swift */,
+			);
+			path = Intents;
+			sourceTree = "<group>";
+		};
+		A6BDFEAF9CA9A275192C476A /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				51A433AB46C25AE70DBC4590 /* BagScannerTests.swift */,
+				6B48A37F2AF8F4DDAE267616 /* LogicTests.swift */,
+				0913A870624FAA58D4D8BB2B /* StoreTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		ADBCA39E90C1B8EF37B12EE9 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				88B1C9BABF0D8173791BD518 /* EpisodeDetailView.swift */,
+				DFD965F790F66E9A5D63C109 /* HistoryView.swift */,
+				EAD64B7C03BAD43890F63C89 /* HomeView.swift */,
+				5FB7530BC23CE655F8C66DC2 /* InsightsView.swift */,
+				1B3C6BE21F7C4DED41186F3A /* LogViews.swift */,
+				B5201880E05D498E35988F28 /* PaywallView.swift */,
+				657942D780C53EE42AF871D6 /* PrescriptionViews.swift */,
+				BB124D62BAA5B6FFFEF90739 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		C369259056A66CC07FA3C10E = {
+			isa = PBXGroup;
+			children = (
+				C8FB7C56FC2BD1421B10B705 /* App */,
+				E96D68B7693FC52E5CF93818 /* Shared */,
+				A6BDFEAF9CA9A275192C476A /* Tests */,
+				393C34DAD51F97AEA5731EE5 /* Watch */,
+				DE861BECD99A0379B22C8E5A /* Widget */,
+				EF8558EA2EF52999D7393F8C /* Frameworks */,
+				0B262328072B075BBA1060AB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C8FB7C56FC2BD1421B10B705 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				7A915FE15E343545C50489FF /* Intents */,
+				EA6B99A104E8C7F50476E81B /* Resources */,
+				F8BA779D88DBEC63BE4D0A24 /* Services */,
+				ADBCA39E90C1B8EF37B12EE9 /* Views */,
+				75ED39B85274873D5B3FC36D /* Assets.xcassets */,
+				E24265F8444C1CF744B4F70C /* Info.plist */,
+				450F2E579E94408BCF0E76A9 /* Mend.entitlements */,
+				332369FF378D98223BCE9255 /* MendApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		DE861BECD99A0379B22C8E5A /* Widget */ = {
+			isa = PBXGroup;
+			children = (
+				5D63CD68C66D7E317D10F2B1 /* Info.plist */,
+				6F50E290C9E332FCCFF0531F /* MendWidget.entitlements */,
+				62EB2F25F27A2088BA03C431 /* MendWidget.swift */,
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
+		E96D68B7693FC52E5CF93818 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				4485CAAC374B154E515311E5 /* Logic */,
+				2B283B9EB9468CB1B9285510 /* Models.swift */,
+				0B08074D4445DF9CB049C3A0 /* Store.swift */,
+				21AB8DFFA321C8443CBD44CB /* WatchMessages.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		EA6B99A104E8C7F50476E81B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				7CBFD9347E59F66F9D1CCD40 /* AppShortcuts.xcstrings */,
+				FBAD1CDEAB810B935B57978C /* InfoPlist.xcstrings */,
+				EED0CBC66D55DE02903ED34C /* Localizable.xcstrings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		EF8558EA2EF52999D7393F8C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				5459309F3857A7564A00B277 /* HealthKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F8BA779D88DBEC63BE4D0A24 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				05C1FA3706B8EB3C0A72751A /* BagScanner.swift */,
+				625CB293742BADB3E588D5C6 /* PhoneSession.swift */,
+				D969F2550E7E813DB6A5CC3E /* ReportRenderer.swift */,
+				BE398205DA8FF0CCB3FAC4B4 /* Services.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		44588D45988D4261783E2114 /* MendWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9DAAD096C3D87702961DB085 /* Build configuration list for PBXNativeTarget "MendWidget" */;
+			buildPhases = (
+				0114DCA032156F3D167CF34B /* Sources */,
+				187E909191370AE03BBBB137 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MendWidget;
+			packageProductDependencies = (
+			);
+			productName = MendWidget;
+			productReference = 52982C161643EF2CCBEAB1E1 /* MendWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		5C173728DE43D223436C4A7E /* MendTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 05B2880FE03D666AF01EA904 /* Build configuration list for PBXNativeTarget "MendTests" */;
+			buildPhases = (
+				9A2A665FFB214A20678DC731 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F90D4F0DC4D32A5AAAC67892 /* PBXTargetDependency */,
+			);
+			name = MendTests;
+			packageProductDependencies = (
+			);
+			productName = MendTests;
+			productReference = CE06F8726E9E33E86F2F7D17 /* MendTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		8B24C42DB33FE21DA15958CC /* MendWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 93DE429938BADB591D701E89 /* Build configuration list for PBXNativeTarget "MendWatch" */;
+			buildPhases = (
+				F11516601FC244FBC26CF016 /* Sources */,
+				BED38C8A41948D5D1A8EA7F2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MendWatch;
+			packageProductDependencies = (
+			);
+			productName = MendWatch;
+			productReference = C587569A6C7D1F0AF5A584B7 /* MendWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A8C688ABB5B1FC413D27D046 /* Mend */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CF238FEC4CF2B5893C10DACC /* Build configuration list for PBXNativeTarget "Mend" */;
+			buildPhases = (
+				F52AD3D2A476DD0974172855 /* Sources */,
+				3540AD68D96BA3F631688228 /* Resources */,
+				63EC8F99001F4E1CBA9E5A41 /* Frameworks */,
+				F5C6ACBA9DF6F7971B1327B0 /* Embed Foundation Extensions */,
+				C82A6D60D62E66FB9E70533F /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C5250AF28353D609B0EDA6F0 /* PBXTargetDependency */,
+				FF04921BA2E86867BBDA5CE5 /* PBXTargetDependency */,
+			);
+			name = Mend;
+			packageProductDependencies = (
+			);
+			productName = Mend;
+			productReference = 6AA31FB19FDF5F4ED428EA01 /* Mend.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		315A0EE0FA161FDB966F93D8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					44588D45988D4261783E2114 = {
+						DevelopmentTeam = QGAQ3AY3R3;
+					};
+					5C173728DE43D223436C4A7E = {
+						DevelopmentTeam = QGAQ3AY3R3;
+					};
+					8B24C42DB33FE21DA15958CC = {
+						DevelopmentTeam = QGAQ3AY3R3;
+					};
+					A8C688ABB5B1FC413D27D046 = {
+						DevelopmentTeam = QGAQ3AY3R3;
+					};
+				};
+			};
+			buildConfigurationList = 768EB25AD7B43C15DBA36BEC /* Build configuration list for PBXProject "Mend" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				ko,
+			);
+			mainGroup = C369259056A66CC07FA3C10E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0B262328072B075BBA1060AB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A8C688ABB5B1FC413D27D046 /* Mend */,
+				44588D45988D4261783E2114 /* MendWidget */,
+				8B24C42DB33FE21DA15958CC /* MendWatch */,
+				5C173728DE43D223436C4A7E /* MendTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		187E909191370AE03BBBB137 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				12069A29D4FB5E488F5B9E14 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3540AD68D96BA3F631688228 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4D8E0787F0ADC3C6565E3B44 /* AppShortcuts.xcstrings in Resources */,
+				7595A5E4028C11CE9E74B241 /* Assets.xcassets in Resources */,
+				9BDBB7E5BEA533BF84EB3B9D /* InfoPlist.xcstrings in Resources */,
+				E15C3B8DFAF697031E731358 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BED38C8A41948D5D1A8EA7F2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D59FBC48953EA59AF8EA3C48 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0114DCA032156F3D167CF34B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2458728D2941DF80591DFD98 /* Logic.swift in Sources */,
+				BB47435F530804A85A1C3743 /* MendWidget.swift in Sources */,
+				9DD850A9A548C15094817C24 /* Models.swift in Sources */,
+				2E87363F22B7F7765DA7308D /* PrescriptionParser.swift in Sources */,
+				B253ADB6259CF356E5208274 /* Store.swift in Sources */,
+				35897F339B2E11FDECF64455 /* WatchMessages.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9A2A665FFB214A20678DC731 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2F434D8A358D228DE90005D2 /* BagScannerTests.swift in Sources */,
+				F5E09B54ACA2A30936DC3723 /* LogicTests.swift in Sources */,
+				AAA2B3D888AB78958E5F1E26 /* StoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F11516601FC244FBC26CF016 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EAB43FCAD37F004DEB8E865F /* Logic.swift in Sources */,
+				45ADAB32B7C79D423F1BF83E /* MendWatchApp.swift in Sources */,
+				F53C0F9D685FB29EFBDEA2CB /* PrescriptionParser.swift in Sources */,
+				DC7CE1B0E6C9F990EF6FC1AA /* WatchMessages.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F52AD3D2A476DD0974172855 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				04AC16E7655150AB247D7888 /* BagScanner.swift in Sources */,
+				91B2DE376A1D6B68E2E6C25A /* EpisodeDetailView.swift in Sources */,
+				D33711CFB13C74CA5D17FAE7 /* HistoryView.swift in Sources */,
+				EFE58EDB99EB02E365193967 /* HomeView.swift in Sources */,
+				06AC77C49CB77CC26A383E17 /* InsightsView.swift in Sources */,
+				B062DC127B1FE01A33E5B206 /* LogIntents.swift in Sources */,
+				76F059DFDFA874E4F84111A3 /* LogViews.swift in Sources */,
+				57203E55EE6BFBB8D7820F75 /* Logic.swift in Sources */,
+				D461617121E25E72BBF123E9 /* MendApp.swift in Sources */,
+				C232E154C7BB7AF401A8C881 /* Models.swift in Sources */,
+				E05196C4D0C9B59C1C675DC5 /* PaywallView.swift in Sources */,
+				6A7F4BDD4B13C04DB600F340 /* PhoneSession.swift in Sources */,
+				37E1C3BF09FBEB0DC4226033 /* PrescriptionParser.swift in Sources */,
+				16E0EECD035248461E1A9B5E /* PrescriptionViews.swift in Sources */,
+				E06C181A8825659A5F5752A0 /* ReportRenderer.swift in Sources */,
+				035B0E2CF01036546C217A7E /* Services.swift in Sources */,
+				9A8B16FD136A71F44ECED982 /* SettingsView.swift in Sources */,
+				6EBA713598379E5C4F0F6ED3 /* Store.swift in Sources */,
+				2889A8A9B1564826706D165C /* WatchMessages.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C5250AF28353D609B0EDA6F0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 44588D45988D4261783E2114 /* MendWidget */;
+			targetProxy = C0109577A969311CD6DDC4AF /* PBXContainerItemProxy */;
+		};
+		F90D4F0DC4D32A5AAAC67892 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A8C688ABB5B1FC413D27D046 /* Mend */;
+			targetProxy = 7B83374F23E52544E8170D4E /* PBXContainerItemProxy */;
+		};
+		FF04921BA2E86867BBDA5CE5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8B24C42DB33FE21DA15958CC /* MendWatch */;
+			targetProxy = E70EE8125AB6E8BB41BF6F74 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		06A1ED06F4AE2C784F3230AC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widget/MendWidget.entitlements;
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.mend.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		30698B27AF9A7B1BDEF11F5F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/Mend.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.mend;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		31860A70A1A080A8837E5911 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = Watch/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.mend.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		593208560FA9F204D3AED4FB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.mend.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Mend.app/Mend";
+			};
+			name = Debug;
+		};
+		70B327768F16A0901808A3A0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Release;
+		};
+		9A5F3B85C0E4EA80AB4ACBB6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widget/MendWidget.entitlements;
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.mend.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A1E78EA49676F43BCD585D0E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.mend.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Mend.app/Mend";
+			};
+			name = Release;
+		};
+		A8B4BB6015CE05AE33891796 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Debug;
+		};
+		BA2D303A6D52BBEC50D78B69 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = Watch/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.mend.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		C719947252DD379DF9ECA785 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/Mend.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.mend;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		05B2880FE03D666AF01EA904 /* Build configuration list for PBXNativeTarget "MendTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				593208560FA9F204D3AED4FB /* Debug */,
+				A1E78EA49676F43BCD585D0E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		768EB25AD7B43C15DBA36BEC /* Build configuration list for PBXProject "Mend" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A8B4BB6015CE05AE33891796 /* Debug */,
+				70B327768F16A0901808A3A0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		93DE429938BADB591D701E89 /* Build configuration list for PBXNativeTarget "MendWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BA2D303A6D52BBEC50D78B69 /* Debug */,
+				31860A70A1A080A8837E5911 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9DAAD096C3D87702961DB085 /* Build configuration list for PBXNativeTarget "MendWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9A5F3B85C0E4EA80AB4ACBB6 /* Debug */,
+				06A1ED06F4AE2C784F3230AC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CF238FEC4CF2B5893C10DACC /* Build configuration list for PBXNativeTarget "Mend" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				30698B27AF9A7B1BDEF11F5F /* Debug */,
+				C719947252DD379DF9ECA785 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 315A0EE0FA161FDB966F93D8 /* Project object */;
+}

@@ -1,0 +1,52 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "CFBundleDisplayName": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mend"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다나음"
+          }
+        }
+      }
+    },
+    "NSCameraUsageDescription": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "약봉지에 인쇄된 약 정보를 읽으려고 카메라를 사용해요. 사진은 iPhone 밖으로 나가지 않아요."
+          }
+        }
+      }
+    },
+    "NSHealthShareUsageDescription": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지난 아픈 에피소드 전에 안정 시 심박수와 심박 변이가 어떻게 변했는지 보여주기 위해 읽어요. 데이터는 iPhone 밖으로 나가지 않아요."
+          }
+        }
+      }
+    },
+    "NSHealthUpdateUsageDescription": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다나음은 Apple 건강에 쓰지 않아요."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
