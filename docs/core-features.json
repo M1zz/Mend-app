@@ -1,0 +1,39 @@
+{
+  "features": [
+    {
+      "id": "scan-bag",
+      "test": "MendTests/BagScannerTests",
+      "title": "약봉지 사진에서 약 읽기",
+      "steps": ["홈에서 약봉지 찍기를 누른다", "약 이름이 적힌 표가 다 나오게 찍는다"],
+      "expect": "약 이름, 용량, 횟수, 일수가 채워지고, 못 읽은 칸은 비어 있다"
+    },
+    {
+      "id": "prescription-period",
+      "test": "MendTests/PrescriptionParserTests",
+      "title": "언제부터 언제까지 먹는지 알려 주기",
+      "steps": ["처방을 저장하고 홈의 지금 먹는 약을 본다"],
+      "expect": "시작일과 끝나는 날, 남은 일수가 처방대로 나온다"
+    },
+    {
+      "id": "illness-history",
+      "test": "MendTests/LogServiceTests",
+      "title": "아팠던 기록 묶어 보기와 백업",
+      "steps": ["체온과 약을 기록하고 기록 탭을 연다", "백업을 내보냈다가 다시 가져온다"],
+      "expect": "한 번 아팠던 기간으로 묶여 보이고, 가져온 뒤에도 기록이 그대로다"
+    },
+    {
+      "id": "fever-free",
+      "test": "MendTests/FeverFreeTests",
+      "title": "열이 내린 뒤 지난 시간",
+      "steps": ["열이 있는 체온과 정상 체온을 차례로 기록한다"],
+      "expect": "해열제를 먹은 시각까지 반영해 열 없이 지난 시간이 나온다"
+    },
+    {
+      "id": "dose-interval",
+      "test": "MendTests/DoseTests",
+      "title": "직접 정한 간격으로 다음 약 시각 보기",
+      "steps": ["약에 간격을 적고 먹은 시각을 기록한다"],
+      "expect": "적은 간격대로 다음 시각이 나오고, 간격이 없으면 시각을 만들지 않는다"
+    }
+  ]
+}

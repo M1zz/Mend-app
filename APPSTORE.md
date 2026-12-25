@@ -134,3 +134,7 @@ https://m1zz.github.io/Mend/en/index.html
 ### 개인정보처리방침 URL
 
 https://m1zz.github.io/Mend/en/privacy.html
+
+## 카테고리
+
+건강 및 피트니스
