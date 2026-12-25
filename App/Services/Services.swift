@@ -177,6 +177,18 @@ enum BackupService {
     struct PersonDTO: Codable {
         var id: UUID, name: String, emoji: String, isSelf: Bool, sortIndex: Int, colorIndex: Int
         var episodes: [EpisodeDTO]
+        /// Optional so backups written before prescriptions existed still import.
+        var prescriptions: [PrescriptionDTO]?
+    }
+
+    /// The bag photo is left out to keep daily backups small.
+    struct PrescriptionDTO: Codable {
+        var id: UUID, episodeID: UUID?, issuedAt: Date, pharmacy: String
+        var drugs: [DrugDTO]
+    }
+
+    struct DrugDTO: Codable {
+        var id: UUID, name: String, amountPerDose: String, timesPerDay: Int, days: Int, sortIndex: Int
     }
 
     struct EpisodeDTO: Codable {
@@ -220,6 +232,13 @@ enum BackupService {
                                                   doseText: e.doseText, minIntervalHours: e.minIntervalHours,
                                                   isFeverReducer: e.isFeverReducer, note: e.note)
                                      })
+                      },
+                      prescriptions: p.sortedPrescriptions.map { rx in
+                          PrescriptionDTO(id: rx.id, episodeID: rx.episode?.id, issuedAt: rx.issuedAt, pharmacy: rx.pharmacy,
+                                          drugs: rx.sortedDrugs.map {
+                                              DrugDTO(id: $0.id, name: $0.name, amountPerDose: $0.amountPerDose,
+                                                      timesPerDay: $0.timesPerDay, days: $0.days, sortIndex: $0.sortIndex)
+                                          })
                       })
         }
         let meds = ((try? context.fetch(FetchDescriptor<MedicationPreset>(sortBy: [SortDescriptor(\.sortIndex)]))) ?? []).map {
@@ -273,6 +292,30 @@ enum BackupService {
                     entry.episode = episode
                     imported += 1
                 }
+            }
+        }
+        let episodesByID = Dictionary(((try? context.fetch(FetchDescriptor<Episode>())) ?? []).map { ($0.id, $0) },
+                                      uniquingKeysWith: { a, _ in a })
+        let peopleByID = Dictionary(LogService.people(in: context).map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
+        let existingPrescriptions = Set(((try? context.fetch(FetchDescriptor<Prescription>())) ?? []).map(\.id))
+        for p in file.people {
+            for rx in p.prescriptions ?? [] where !existingPrescriptions.contains(rx.id) {
+                let prescription = Prescription(issuedAt: rx.issuedAt)
+                prescription.id = rx.id
+                prescription.pharmacy = rx.pharmacy
+                context.insert(prescription)
+                prescription.person = peopleByID[p.id]
+                prescription.episode = rx.episodeID.flatMap { episodesByID[$0] }
+                for d in rx.drugs {
+                    let drug = PrescribedDrug(name: d.name, sortIndex: d.sortIndex)
+                    drug.id = d.id
+                    drug.amountPerDose = d.amountPerDose
+                    drug.timesPerDay = d.timesPerDay
+                    drug.days = d.days
+                    context.insert(drug)
+                    drug.prescription = prescription
+                }
+                imported += 1
             }
         }
         for m in file.medications where !existingMeds.contains(DoseScheduler.normalizedKey(m.name)) {
@@ -333,6 +376,18 @@ enum BackupService {
                         e.minIntervalHours.map { String($0) } ?? "", e.kind == .medication ? String(e.isFeverReducer) : "",
                         esc(e.note)
                     ].joined(separator: ","))
+                }
+            }
+        }
+        // Prescribed medicines go in the same table: amount as printed, course in the note column.
+        for p in LogService.people(in: context) {
+            for rx in p.sortedPrescriptions {
+                for d in rx.sortedDrugs {
+                    let course = [rx.pharmacy, d.timesPerDay > 0 ? "\(d.timesPerDay)/day" : "", d.days > 0 ? "\(d.days) days" : ""]
+                        .filter { !$0.isEmpty }.joined(separator: "; ")
+                    rows.append([esc(p.name), rx.episode.map { iso.string(from: $0.startedAt) } ?? "", iso.string(from: rx.issuedAt),
+                                 "prescription", "", esc(""), "", esc(d.name), esc(d.amountPerDose), "", "", esc(course)]
+                        .joined(separator: ","))
                 }
             }
         }

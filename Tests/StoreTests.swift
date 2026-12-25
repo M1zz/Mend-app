@@ -97,4 +97,31 @@ private func draft(day: Int, days: Int) -> PrescriptionDraft {
         #expect(person.prescriptions?.count == 1)
         #expect(person.prescriptions?.first?.episode == nil)
     }
+
+    @Test func backupRoundTripKeepsPrescriptions() throws {
+        let (context, person) = try makeContext()
+        let p = LogService.savePrescription(draft(day: 1, days: 3), for: person, now: date(21), calendar: cal, context: context)
+        let data = try BackupService.makeBackup(context: context)
+
+        let (other, _) = try makeContext()
+        try BackupService.restore(from: data, context: other)
+        try BackupService.restore(from: data, context: other) // a second import must not duplicate
+        let restored = try other.fetch(FetchDescriptor<Prescription>())
+        #expect(restored.count == 1)
+        #expect(restored.first?.id == p.id)
+        #expect(restored.first?.person?.id == person.id)
+        #expect(restored.first?.episode?.id == p.episode?.id)
+        #expect(restored.first?.sortedDrugs.map(\.amountPerDose) == ["1정"])
+    }
+
+    @Test func oldBackupWithoutPrescriptionsStillImports() throws {
+        let (context, person) = try makeContext()
+        LogService.logNote("a", for: person, at: date(1), context: context)
+        var json = try #require(try JSONSerialization.jsonObject(with: BackupService.makeBackup(context: context)) as? [String: Any])
+        var people = try #require(json["people"] as? [[String: Any]])
+        people[0]["prescriptions"] = nil
+        json["people"] = people
+        let (other, _) = try makeContext()
+        #expect(try BackupService.restore(from: JSONSerialization.data(withJSONObject: json), context: other) == 1)
+    }
 }
