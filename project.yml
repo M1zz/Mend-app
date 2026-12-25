@@ -107,6 +107,8 @@ targets:
     platform: iOS
     sources:
       - Tests
+      - path: Config/Mend.storekit
+        buildPhase: resources
     dependencies:
       - target: Mend
     settings:
@@ -122,3 +124,5 @@ schemes:
     test:
       targets:
         - MendTests
+    run:
+      storeKitConfiguration: Config/Mend.storekit

@@ -7,6 +7,15 @@ struct MendApp: App {
     @State private var pro = ProStore()
     @Environment(\.scenePhase) private var scenePhase
 
+    /// Tests open their own StoreKit session, so the app must not connect to the real store first.
+    private static var isRunningTests: Bool {
+        #if DEBUG
+        ProcessInfo.processInfo.environment["XCTestConfigurationFilePath"] != nil
+        #else
+        false
+        #endif
+    }
+
     init() {
         NotificationService.shared.install()
         PhoneSession.shared.activate()
@@ -17,7 +26,7 @@ struct MendApp: App {
             RootView()
                 .environment(settings)
                 .environment(pro)
-                .task { await pro.start() }
+                .task { if !Self.isRunningTests { await pro.start() } }
         }
         .modelContainer(MendStore.shared)
         .onChange(of: scenePhase) { _, phase in

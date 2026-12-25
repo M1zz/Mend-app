@@ -1,0 +1,47 @@
+{
+  "identifier" : "4D454E44",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "14000",
+      "familyShareable" : false,
+      "internalID" : "6852126204",
+      "localizations" : [
+        { "description" : "Pay once and keep every Pro feature", "displayName" : "Mend Pro Lifetime", "locale" : "en_US" },
+        { "description" : "한 번 구매로 모든 Pro 기능을 계속 쓸 수 있어요", "displayName" : "다나음 Pro 평생 이용권", "locale" : "ko" }
+      ],
+      "productID" : "com.leeo.mend.pro.lifetime",
+      "referenceName" : "Mend Pro Lifetime",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : { "_locale" : "ko", "_storefront" : "KOR", "_storeKitErrors" : [] },
+  "subscriptionGroups" : [
+    {
+      "id" : "22757007",
+      "localizations" : [],
+      "name" : "Mend Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "9900",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6852127594",
+          "introductoryOffer" : null,
+          "localizations" : [
+            { "description" : "Every Pro feature for one year", "displayName" : "Mend Pro Yearly", "locale" : "en_US" },
+            { "description" : "1년 동안 모든 Pro 기능을 쓸 수 있어요", "displayName" : "다나음 Pro 연간 이용권", "locale" : "ko" }
+          ],
+          "productID" : "com.leeo.mend.pro.yearly",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Mend Pro Yearly",
+          "subscriptionGroupID" : "22757007",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : { "major" : 3, "minor" : 0 }
+}
