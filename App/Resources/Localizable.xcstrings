@@ -83,16 +83,6 @@
         }
       }
     },
-    "%@ · %@ times a day": {
-      "localizations": {
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@ · 하루 %2$@번"
-          }
-        }
-      }
-    },
     "%@ – %@": {
       "localizations": {
         "ko": {
@@ -962,6 +952,16 @@
         }
       }
     },
+    "For 1 day": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1일 동안"
+          }
+        }
+      }
+    },
     "From %@ · days not set": {
       "localizations": {
         "ko": {
@@ -1668,6 +1668,16 @@
         }
       }
     },
+    "Privacy Policy": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "개인정보 처리방침"
+          }
+        }
+      }
+    },
     "Pro is unlocked. Thank you!": {
       "localizations": {
         "ko": {
@@ -2145,6 +2155,16 @@
         }
       }
     },
+    "Terms of Use": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이용약관"
+          }
+        }
+      }
+    },
     "That family member no longer exists.": {
       "localizations": {
         "ko": {
@@ -2181,6 +2201,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "설정한 최소 간격이 지났어요. 다시 먹이기 전에 라벨이나 의사 지시를 확인하세요."
+          }
+        }
+      }
+    },
+    "The yearly plan renews automatically until you cancel it in your Apple Account settings.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "연간 이용권은 Apple 계정 설정에서 해지할 때까지 자동으로 갱신돼요."
           }
         }
       }
@@ -2412,6 +2442,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "지금"
+          }
+        }
+      }
+    },
+    "once a day": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "하루 1번"
           }
         }
       }

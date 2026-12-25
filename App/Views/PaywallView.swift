@@ -2,6 +2,13 @@ import StoreKit
 import SwiftData
 import SwiftUI
 
+enum AppLinks {
+    static var privacy: URL {
+        let lang = Locale.current.language.languageCode == .korean ? "ko" : "en"
+        return URL(string: "https://m1zz.github.io/Mend/\(lang)/privacy.html")!
+    }
+}
+
 struct PaywallView: View {
     @Environment(ProStore.self) private var pro
     @Environment(\.dismiss) private var dismiss
@@ -54,6 +61,12 @@ struct PaywallView: View {
                     }
                     Button("Restore purchases") { Task { await pro.restore(); if pro.isPro { dismiss() } } }
                     if let errorText { Text(errorText).font(.body).foregroundStyle(.red) }
+                } footer: {
+                    Text("The yearly plan renews automatically until you cancel it in your Apple Account settings.").font(.body)
+                }
+                Section {
+                    Link("Terms of Use", destination: URL(string: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/")!)
+                    Link("Privacy Policy", destination: AppLinks.privacy)
                 }
             }
             .toolbar { ToolbarItem(placement: .cancellationAction) { Button("Close") { dismiss() } } }

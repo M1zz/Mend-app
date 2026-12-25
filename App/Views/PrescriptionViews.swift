@@ -187,13 +187,15 @@ struct PrescriptionEditor: View {
                         TextField("Amount each time (as printed)", text: $drug.amountPerDose)
                         Stepper(value: $drug.timesPerDay, in: 0...12) {
                             if drug.timesPerDay > 0 {
-                                Text("\(Fmt.int(drug.timesPerDay)) times a day")
+                                Text(DrugText.frequency(drug.timesPerDay))
                             } else {
                                 Text("Times a day: not set").foregroundStyle(.secondary)
                             }
                         }
                         Stepper(value: $drug.days, in: 0...365) {
-                            if drug.days > 0 {
+                            if drug.days == 1 {
+                                Text("For 1 day")
+                            } else if drug.days > 0 {
                                 Text("For \(Fmt.int(drug.days)) days")
                             } else {
                                 Text("Days: not set").foregroundStyle(.secondary)
@@ -244,6 +246,12 @@ struct PrescriptionEditor: View {
 
 // MARK: - Display
 
+enum DrugText {
+    static func frequency(_ timesPerDay: Int) -> String {
+        timesPerDay == 1 ? String(localized: "once a day") : String(localized: "\(Fmt.int(timesPerDay)) times a day")
+    }
+}
+
 /// One prescribed medicine: what, how much, from when to when.
 struct DrugCourseRow: View {
     let drug: PrescribedDrug
@@ -273,8 +281,8 @@ struct DrugCourseRow: View {
     private var doseLine: String? {
         let amount = drug.amountPerDose.trimmingCharacters(in: .whitespaces)
         switch (amount.isEmpty, drug.timesPerDay > 0) {
-        case (false, true): return String(localized: "\(amount) · \(Fmt.int(drug.timesPerDay)) times a day")
-        case (true, true): return String(localized: "\(Fmt.int(drug.timesPerDay)) times a day")
+        case (false, true): return "\(amount) · \(DrugText.frequency(drug.timesPerDay))"
+        case (true, true): return DrugText.frequency(drug.timesPerDay)
         case (false, false): return amount
         case (true, false): return nil
         }

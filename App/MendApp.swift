@@ -33,6 +33,9 @@ struct RootView: View {
     @Environment(\.modelContext) private var context
     /// `-tab 1` on the command line opens a given tab (screenshots, UI checks).
     @State private var tab = UserDefaults.standard.integer(forKey: "tab")
+    #if DEBUG
+    @State private var scene = ""
+    #endif
 
     var body: some View {
         TabView(selection: $tab) {
@@ -45,11 +48,17 @@ struct RootView: View {
             LogService.seedIfNeeded(settings: settings, context: context)
             #if DEBUG
             DemoData.seedIfRequested(context: context)
+            scene = UserDefaults.standard.string(forKey: "scene") ?? ""
             #endif
             PhoneSession.shared.settings = settings
             PhoneSession.shared.sendContext()
             BackupService.autoBackupIfNeeded(context: context)
         }
+        #if DEBUG
+        .fullScreenCover(isPresented: Binding(get: { !scene.isEmpty }, set: { if !$0 { scene = "" } })) {
+            DemoScene(name: scene)
+        }
+        #endif
     }
 }
 
@@ -91,36 +100,3 @@ struct MedicalDisclaimer: View {
             .foregroundStyle(.secondary)
     }
 }
-
-#if DEBUG
-/// Launch with `-demo YES` to fill an empty store with a sample illness (screenshots, UI checks).
-@MainActor
-enum DemoData {
-    static func seedIfRequested(context: ModelContext) {
-        guard UserDefaults.standard.bool(forKey: "demo"), let me = LogService.people(in: context).first,
-              (me.episodes ?? []).isEmpty else { return }
-        let cal = Calendar.current
-        func ago(_ days: Int, _ hour: Int) -> Date {
-            cal.date(bySettingHour: hour, minute: 0, second: 0, of: cal.date(byAdding: .day, value: -days, to: .now)!)!
-        }
-        var old = PrescriptionDraft()
-        old.issuedAt = ago(40, 10)
-        old.pharmacy = "온누리약국"
-        old.drugs = [DrugDraft(name: "록소프로펜정", amountPerDose: "1정", timesPerDay: 3, days: 4),
-                     DrugDraft(name: "레바미피드정", amountPerDose: "1정", timesPerDay: 3, days: 4)]
-        LogService.savePrescription(old, for: me, context: context)
-
-        LogService.logTemperature(38.6, for: me, at: ago(1, 21), context: context)
-        LogService.logSymptom("Sore throat", severity: 2, for: me, at: ago(1, 21), context: context)
-        LogService.logSymptom("Cough", severity: 1, for: me, at: ago(0, 8), context: context)
-        LogService.logTemperature(37.8, for: me, at: ago(0, 8), context: context)
-        var bag = PrescriptionDraft()
-        bag.issuedAt = ago(1, 18)
-        bag.pharmacy = "튼튼약국"
-        bag.drugs = [DrugDraft(name: "타이레놀정500mg", amountPerDose: "1정", timesPerDay: 3, days: 3),
-                     DrugDraft(name: "코대원에스시럽", amountPerDose: "20ml", timesPerDay: 3, days: 3),
-                     DrugDraft(name: "슈다페드정", amountPerDose: "0.5정", timesPerDay: 2, days: 5)]
-        LogService.savePrescription(bag, for: me, context: context)
-    }
-}
-#endif

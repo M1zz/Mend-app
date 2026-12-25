@@ -7,7 +7,17 @@ struct MendWatchApp: App {
 
     var body: some Scene {
         WindowGroup {
+            #if DEBUG
+            if UserDefaults.standard.string(forKey: "scene") == "temperature", let person = session.context?.people.first {
+                NavigationStack { WatchTemperatureView(person: person) }.environment(session)
+            } else if UserDefaults.standard.string(forKey: "scene") == "person", let person = session.context?.people.first {
+                NavigationStack { WatchPersonView(person: person) }.environment(session)
+            } else {
+                WatchRootView().environment(session)
+            }
+            #else
             WatchRootView().environment(session)
+            #endif
         }
     }
 }
@@ -27,6 +37,12 @@ final class WatchSession: NSObject, WCSessionDelegate {
            let cached = WatchContext(dictionary: [WatchContext.key: data]) {
             context = cached
         }
+        #if DEBUG
+        if UserDefaults.standard.bool(forKey: "demo") {
+            context = .demo   // App Store screenshots
+            return
+        }
+        #endif
         if WCSession.isSupported() {
             WCSession.default.delegate = self
             WCSession.default.activate()
@@ -175,3 +191,19 @@ struct WatchMedicationConfirmView: View {
         }
     }
 }
+
+#if DEBUG
+extension WatchContext {
+    static var demo: WatchContext {
+        let ko = Locale.current.language.languageCode == .korean
+        let child = WatchPerson(id: UUID(), name: ko ? "민아" : "Mina", emoji: "👧", isSick: true)
+        return WatchContext(
+            people: [child,
+                     WatchPerson(id: UUID(), name: ko ? "나" : "Me", emoji: "🙂", isSick: true),
+                     WatchPerson(id: UUID(), name: ko ? "지훈" : "Alex", emoji: "👨", isSick: false)],
+            medications: [WatchMedication(id: UUID(), name: ko ? "아세트아미노펜" : "Acetaminophen", doseText: "", isFeverReducer: true),
+                          WatchMedication(id: UUID(), name: ko ? "이부프로펜" : "Ibuprofen", doseText: "", isFeverReducer: true)],
+            unitRaw: ko ? "celsius" : "fahrenheit", lastTemperatureC: [child.id: 38.4])
+    }
+}
+#endif

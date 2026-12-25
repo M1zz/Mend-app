@@ -40,13 +40,13 @@
       "localizations": {
         "en": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "Mend uses the camera to read the medicines printed on a medicine bag. The photo stays on your iPhone."
           }
         },
         "ko": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "약봉지에 인쇄된 약 정보를 읽으려고 카메라를 사용해요. 사진은 iPhone 밖으로 나가지 않아요."
           }
         }
@@ -58,13 +58,13 @@
       "localizations": {
         "en": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "Mend reads resting heart rate and heart rate variability to show how they changed before your past sick episodes. Nothing leaves your iPhone."
           }
         },
         "ko": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "지난 아픈 에피소드 전에 안정 시 심박수와 심박 변이가 어떻게 변했는지 보여주기 위해 읽어요. 데이터는 iPhone 밖으로 나가지 않아요."
           }
         }
@@ -76,13 +76,13 @@
       "localizations": {
         "en": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "Mend does not write to Apple Health."
           }
         },
         "ko": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "다나음은 Apple 건강에 쓰지 않아요."
           }
         }
