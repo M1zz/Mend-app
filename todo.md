@@ -1,6 +1,8 @@
 # Mend todo
 
-- [ ] HUMAN: create the app in App Store Connect (com.leeo.mend), in-app purchases and prices, age rating, privacy label
+- [x] App Store Connect set up; 2026.52.1 (build 3) and both in-app purchases submitted for review on 2026-12-26
+- [ ] HUMAN: photograph 2-3 real medicine bags and check the result (not verified before submission)
+- [ ] HUMAN: confirm the EU trader status (currently non-trader) in App Store Connect > Business
 - [ ] HUMAN: OK to publish docs/site as a public GitHub Pages site (privacy and support URLs must open for review)
 - [ ] DeployBar --prepare 다나음 shows complete, then --deploy
 - [ ] Try the scan with real medicine bags on a device; tune the parser on what it misreads
