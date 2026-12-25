@@ -1,22 +1,21 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "Log medicine in ${applicationName}": {
-      "extractionState": "extracted_with_value",
-      "localizations": {
-        "en": {
-          "stringSet": {
-            "state": "translated",
-            "values": [
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Log medicine in ${applicationName}" : {
+      "localizations" : {
+        "en" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
               "Log medicine in ${applicationName}",
               "Log ${medication} in ${applicationName}"
             ]
           }
         },
-        "ko": {
-          "stringSet": {
-            "state": "translated",
-            "values": [
+        "ko" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
               "${applicationName}에 약 기록",
               "${applicationName}에 ${medication} 기록"
             ]
@@ -24,22 +23,21 @@
         }
       }
     },
-    "Log temperature in ${applicationName}": {
-      "extractionState": "extracted_with_value",
-      "localizations": {
-        "en": {
-          "stringSet": {
-            "state": "translated",
-            "values": [
+    "Log temperature in ${applicationName}" : {
+      "localizations" : {
+        "en" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
               "Log temperature in ${applicationName}",
               "Log temperature for ${person} in ${applicationName}"
             ]
           }
         },
-        "ko": {
-          "stringSet": {
-            "state": "translated",
-            "values": [
+        "ko" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
               "${applicationName}에 체온 기록",
               "${applicationName}에 ${person} 체온 기록"
             ]
@@ -48,5 +46,5 @@
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }
