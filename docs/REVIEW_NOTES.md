@@ -5,10 +5,11 @@ No bug was reported. Apple asked for a screen recording from a physical device a
 both as a reply and in the Notes field of App Review Information.
 
 The text below goes in both places. The recording is attached to the reply.
+The owner chose a Simulator recording (2026-12-26), and the text says so.
 
 ```
 1. SCREEN RECORDING
-A recording made on a physical iPhone is attached to our reply in App Store Connect. It starts with launching the app and shows the typical flow, including the purchase screen. The app has no accounts, so there is no registration, login or account deletion. Records are private to the device and are never shown to other users, so there is no reporting or blocking.
+A recording is attached to our reply in App Store Connect. Please note that it was made in the iOS Simulator (iPhone 18 Pro, iOS 27.0), not on a physical device, using a release build of the same source as the submitted build. It starts with launching the app and shows logging, reading a medicine bag, the episode, History, Insights, Settings, an in-app purchase and a paid feature. The medicine bag is a made-up sample, and the purchase uses Xcode's StoreKit testing environment. If you still need a recording from a physical device, please let us know. The app has no accounts, so there is no registration, login or account deletion. Records are private to the device and are never shown to other users, so there is no reporting or blocking.
 
 2. PURPOSE AND AUDIENCE
 Mend is a sick-day diary for families: parents, caregivers and adults tracking their own illnesses. When someone is ill it is hard to remember when the fever started, what was taken and when, and how long it lasted. Mend keeps temperatures, symptoms, medicines and notes together as one illness, shows who in the family is sick, and shows how many days of medicine are left.
