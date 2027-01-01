@@ -1,3 +1,4 @@
+import LeeoKit
 import SwiftData
 import SwiftUI
 
@@ -17,6 +18,8 @@ struct MendApp: App {
     }
 
     init() {
+        // First, so a scheduled restore finishes before the store opens.
+        LeeoKit.bootstrap(MendSpec.self)
         NotificationService.shared.install()
         PhoneSession.shared.activate()
     }
@@ -26,6 +29,9 @@ struct MendApp: App {
             RootView()
                 .environment(settings)
                 .environment(pro)
+                .leeoCelebrations(appName: MendSpec.displayName)
+                .leeoSatisfactionCheck(MendSpec.self)
+                .leeoFeedbackReplyNotice(MendSpec.self)
                 .task { if !Self.isRunningTests { await pro.start() } }
         }
         .modelContainer(MendStore.shared)

@@ -16,7 +16,7 @@ private func date(_ day: Int, _ hour: Int = 9) -> Date {
 @MainActor
 private func makeContext() throws -> (ModelContext, Person) {
     let schema = Schema(versionedSchema: SchemaV1.self)
-    let container = try ModelContainer(for: schema, configurations: [ModelConfiguration(schema: schema, isStoredInMemoryOnly: true)])
+    let container = try ModelContainer(for: schema, configurations: [ModelConfiguration(schema: schema, isStoredInMemoryOnly: true, cloudKitDatabase: .none)])
     let context = ModelContext(container)
     let person = Person(name: "Mina", emoji: "👧")
     context.insert(person)

@@ -18,6 +18,11 @@ settings:
     LOCALIZATION_PREFERS_STRING_CATALOGS: YES
     SWIFT_EMIT_LOC_STRINGS: YES
 
+packages:
+  LeeoKit:
+    url: https://github.com/M1zz/LeeoKit.git
+    from: 4.9.0
+
 targets:
   Mend:
     type: application
@@ -53,7 +58,10 @@ targets:
         com.apple.developer.healthkit: true
         com.apple.developer.healthkit.access: []
         com.apple.security.application-groups: [group.com.leeo.mend]
+        com.apple.developer.icloud-container-identifiers: [iCloud.com.Ysoup.FeedbackHub]
+        com.apple.developer.icloud-services: [CloudKit]
     dependencies:
+      - package: LeeoKit
       - target: MendWidget
       - target: MendWatch
       - sdk: HealthKit.framework

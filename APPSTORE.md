@@ -46,7 +46,7 @@ DeployBar 가 이 파일을 읽어 App Store Connect 의 스토어 페이지를 
 워치에서 디지털 크라운을 돌려 체온을 남기고, 위젯으로 누가 아픈지 확인해요.
 
 기록은 내 기기에만
-회원가입이 없고 기록을 서버로 보내지 않아요. 매일 자동으로 백업 파일을 만들고, 언제든 내보낼 수 있어요.
+회원가입이 없고, 가족의 기록은 개발자에게 보내지 않아요. 매일 자동으로 백업 파일을 만들고, 언제든 내보낼 수 있어요.
 
 다나음 Pro
 기록, 가족 추가, 타이머, 백업은 계속 무료예요.
@@ -111,7 +111,7 @@ APPLE WATCH AND WIDGETS
 Turn the Digital Crown to log a temperature, and check who is sick from a widget.
 
 YOUR RECORDS STAY WITH YOU
-No account, and nothing is sent to a server. Mend writes a backup file every day and lets you export your data at any time.
+No account, and your family’s records are never sent to the developer. Mend writes a backup file every day and lets you export your data at any time.
 
 MEND PRO
 Logging, family profiles, timers and backups stay free.

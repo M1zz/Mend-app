@@ -1,3 +1,4 @@
+import LeeoKit
 import Charts
 import SwiftData
 import SwiftUI
@@ -71,7 +72,11 @@ struct EpisodeDetailView: View {
 
             Section {
                 if episode.isActive {
-                    Button("Mark as recovered") { LogService.endEpisode(episode, context: context) }
+                    Button("Mark as recovered") {
+                        LogService.endEpisode(episode, context: context)
+                        LeeoAnalyticsCenter.track(.coreAction("recovered"))
+                        LeeoEngagement.shared.registerSignificantEvent()
+                    }
                 } else {
                     Button("Reopen episode") { LogService.reopenEpisode(episode, context: context) }
                 }

@@ -1,3 +1,4 @@
+import LeeoKit
 import SwiftData
 import SwiftUI
 import UniformTypeIdentifiers
@@ -121,7 +122,7 @@ struct SettingsView: View {
                 } header: {
                     Text("Your data")
                 } footer: {
-                    Text("Everything stays on this iPhone. A backup is also saved daily to Files › On My iPhone › Mend › Backups (last 14 days). Importing never deletes anything.")
+                    Text("Your records stay on this iPhone. A backup is also saved daily to Files › On My iPhone › Mend › Backups (last 14 days). Importing never deletes anything.")
                 }
 
                 Section("Mend Pro") {
@@ -140,6 +141,11 @@ struct SettingsView: View {
                     Button("Allow interval reminders") {
                         Task { _ = await NotificationService.shared.requestAuthorization() }
                     }
+                }
+
+                Section("Feedback & Support") {
+                    NavigationLink(LeeoRoadmapText.entry) { LeeoRoadmapView<MendSpec>() }
+                    LeeoSupportSection<MendSpec>()
                 }
 
                 Section {

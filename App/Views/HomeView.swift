@@ -1,3 +1,4 @@
+import LeeoKit
 import SwiftData
 import SwiftUI
 
@@ -118,7 +119,11 @@ struct HomeView: View {
             }
             .confirmationDialog("Mark this episode as recovered?", isPresented: $confirmRecover, titleVisibility: .visible) {
                 Button("Recovered now") {
-                    if let episode = person?.activeEpisode { LogService.endEpisode(episode, context: context) }
+                    if let episode = person?.activeEpisode {
+                        LogService.endEpisode(episode, context: context)
+                        LeeoAnalyticsCenter.track(.coreAction("recovered"))
+                        LeeoEngagement.shared.registerSignificantEvent()
+                    }
                 }
                 Button("Cancel", role: .cancel) {}
             }

@@ -1,3 +1,4 @@
+import LeeoKit
 import Foundation
 import HealthKit
 import Observation
@@ -149,11 +150,13 @@ final class ProStore {
     }
 
     func purchase(_ product: Product) async throws {
+        let wasPro = isPro
         let result = try await product.purchase()
         if case .success(let verification) = result, case .verified(let transaction) = verification {
             await transaction.finish()
         }
         await refresh()
+        if isPro, !wasPro { LeeoCelebration.shared.noteOwned(tierID: "pro", tierName: "Mend Pro", justNow: true) }
     }
 
     func restore() async {

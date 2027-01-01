@@ -791,16 +791,6 @@
         }
       }
     },
-    "Everything stays on this iPhone. A backup is also saved daily to Files › On My iPhone › Mend › Backups (last 14 days). Importing never deletes anything.": {
-      "localizations": {
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "모든 데이터는 이 iPhone에만 있어요. 매일 '파일 › 나의 iPhone › 다나음 › Backups'에 백업도 저장돼요(최근 14일). 가져오기는 아무것도 지우지 않아요."
-          }
-        }
-      }
-    },
     "Export backup (JSON)": {
       "localizations": {
         "ko": {
@@ -2484,6 +2474,74 @@
     },
     "–": {
       "shouldTranslate": false
+    },
+    "Your records stay on this iPhone. A backup is also saved daily to Files › On My iPhone › Mend › Backups (last 14 days). Importing never deletes anything.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your records stay on this iPhone. A backup is also saved daily to Files › On My iPhone › Mend › Backups (last 14 days). Importing never deletes anything."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모든 데이터는 이 iPhone에만 있어요. 매일 '파일 › 나의 iPhone › 다나음 › Backups'에 백업도 저장돼요(최근 14일). 가져오기는 아무것도 지우지 않아요."
+          }
+        }
+      }
+    },
+    "Feedback & Support": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Feedback & Support"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "의견과 지원"
+          }
+        }
+      }
+    },
+    "Care together": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Care together"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "함께 돌보기"
+          }
+        }
+      }
+    },
+    "Keep one record with the people who look after your family.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep one record with the people who look after your family."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "가족을 함께 돌보는 사람과 기록을 같이 씁니다."
+          }
+        }
+      }
     }
   },
   "version": "1.1"
