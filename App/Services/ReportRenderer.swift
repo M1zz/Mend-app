@@ -10,7 +10,8 @@ enum ReportRenderer {
         let sorted = episodes.sorted { $0.startedAt < $1.startedAt }
         guard !sorted.isEmpty else { return nil }
 
-        let stamp = Date.now.formatted(.iso8601.year().month().day())
+        // 시간대를 적지 않은 `.iso8601` 은 세계 표준시의 날짜라, 한국 새벽에는 하루 전이 된다.
+        let stamp = Date.now.formatted(Date.ISO8601FormatStyle(timeZone: .current).year().month().day())
         let url = FileManager.default.temporaryDirectory.appending(path: "Mend-report-\(stamp).pdf")
         var defaultBox = CGRect(x: 0, y: 0, width: pageWidth, height: 842)
         guard let pdf = CGContext(url as CFURL, mediaBox: &defaultBox, nil) else { return nil }
