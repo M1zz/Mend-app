@@ -343,7 +343,8 @@ enum BackupService {
     /// One file per day in Files › On My iPhone › Mend › Backups. Keeps the latest 14.
     @MainActor
     static func autoBackupIfNeeded(context: ModelContext) {
-        let name = "mend-\(Date.now.formatted(.iso8601.year().month().day())).json"
+        // 시간대를 적지 않은 `.iso8601` 은 세계 표준시의 날짜라, 한국 새벽에는 하루 전이 된다.
+        let name = "mend-\(Date.now.formatted(Date.ISO8601FormatStyle(timeZone: .current).year().month().day())).json"
         let url = backupDirectory.appending(path: name)
         guard let data = try? makeBackup(context: context) else { return }
         try? data.write(to: url, options: .atomic)
@@ -358,7 +359,7 @@ enum BackupService {
     @MainActor
     static func exportBackupFile(context: ModelContext) throws -> URL {
         let url = FileManager.default.temporaryDirectory
-            .appending(path: "Mend-backup-\(Date.now.formatted(.iso8601.year().month().day())).json")
+            .appending(path: "Mend-backup-\(Date.now.formatted(Date.ISO8601FormatStyle(timeZone: .current).year().month().day())).json")
         try makeBackup(context: context).write(to: url, options: .atomic)
         return url
     }
